@@ -10,7 +10,7 @@ previously 5 years at Accenture on Healthcare E-Commerce (Selenium + Java + Test
 - 🧩 **Coming next:** Selenium + Java + Cucumber BDD hybrid data-driven framework · Appium (Android/iOS) mobile framework · REST Assured / Karate API suite
 - 📈 **Track record:** 80%+ regression coverage, ~40% faster regression runs, 95%+ pre-production defect detection, 100+ API endpoints validated
 - 🎯 **Heading towards:** Test Architect — framework design, CI strategy, quality metrics
-- 🤖 **AI in QA:** GitHub Copilot and Claude for test design, data generation and defect triage
+- 🤖 **AI in QA:** GitHub Copilot and LLM tools for test design, data generation and defect triage
 
 ## Frameworks
 
